@@ -9,7 +9,10 @@
     * [Sensor config](https://github.com/MoshiMoshi0/TTController/wiki/Sensor-config)
     * [Speed controller](https://github.com/MoshiMoshi0/TTController/wiki/SpeedController)
     * [Effect](https://github.com/MoshiMoshi0/TTController/wiki/Effect)
-* Speed controllers types
+
+---
+
+* Speed controller types
     * [PwmSpeedController](https://github.com/MoshiMoshi0/TTController/wiki/PwmSpeedController)
     * [StaticSpeedController](https://github.com/MoshiMoshi0/TTController/wiki/StaticSpeedController)
     * [CopySpeedController](https://github.com/MoshiMoshi0/TTController/wiki/CopySpeedController)
