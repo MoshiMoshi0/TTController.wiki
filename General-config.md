@@ -1,3 +1,25 @@
+> The config is by default located in `config.json` file. You can modify this in `TTController.Service.exe.Config` file by changing the value of `config-file` key. 
+
+# Table of contents
+
+* [Format](https://github.com/MoshiMoshi0/TTController/wiki/General-config#Format)
+* Variables
+  * [Profiles](https://github.com/MoshiMoshi0/TTController/wiki/General-config#Profiles)
+  * [ComputerStateProfiles](https://github.com/MoshiMoshi0/TTController/wiki/General-config#ComputerStateProfiles)
+  * [PortConfigs](https://github.com/MoshiMoshi0/TTController/wiki/General-config#PortConfigs)
+  * [SensorConfigs](https://github.com/MoshiMoshi0/TTController/wiki/General-config#SensorConfigs)
+  * [SensorTimerInterval](https://github.com/MoshiMoshi0/TTController/wiki/General-config#SensorTimerInterval)
+  * [DeviceSpeedTimerInterval](https://github.com/MoshiMoshi0/TTController/wiki/General-config#DeviceSpeedTimerInterval)
+  * [DeviceRgbTimerInterval](https://github.com/MoshiMoshi0/TTController/wiki/General-config#DeviceRgbTimerInterval)
+  * [LoggingTimerInterval](https://github.com/MoshiMoshi0/TTController/wiki/General-config#LoggingTimerInterval)
+* [Examples](https://github.com/MoshiMoshi0/TTController/wiki/General-config#Examples)
+
+<br>
+
+---
+
+<br>
+
 # Format
 
 ```
@@ -15,17 +37,6 @@
 ```
 
 # Variables
-
-* [Profiles](https://github.com/MoshiMoshi0/TTController/wiki/General-config#Profiles)
-* [ComputerStateProfiles](https://github.com/MoshiMoshi0/TTController/wiki/General-config#ComputerStateProfiles)
-* [PortConfigs](https://github.com/MoshiMoshi0/TTController/wiki/General-config#PortConfigs)
-* [SensorConfigs](https://github.com/MoshiMoshi0/TTController/wiki/General-config#SensorConfigs)
-* [SensorTimerInterval](https://github.com/MoshiMoshi0/TTController/wiki/General-config#SensorTimerInterval)
-* [DeviceSpeedTimerInterval](https://github.com/MoshiMoshi0/TTController/wiki/General-config#DeviceSpeedTimerInterval)
-* [DeviceRgbTimerInterval](https://github.com/MoshiMoshi0/TTController/wiki/General-config#DeviceRgbTimerInterval)
-* [LoggingTimerInterval](https://github.com/MoshiMoshi0/TTController/wiki/General-config#LoggingTimerInterval)
-
----
 
 ## Profiles
 List of [ProfileConfig](https://github.com/MoshiMoshi0/TTController/wiki/Profile-config) objects
