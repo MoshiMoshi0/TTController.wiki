@@ -1,14 +1,14 @@
 # Table of contents
 
-* [Format](https://github.com/MoshiMoshi0/TTController/wiki/PortConfig#Format)
+* [Format](https://github.com/MoshiMoshi0/TTController/wiki/Port-config#Format)
 * Variables
-  * [Ports](https://github.com/MoshiMoshi0/TTController/wiki/PortConfig#Ports)
-  * [Name](https://github.com/MoshiMoshi0/TTController/wiki/PortConfig#Name)
-  * [DeviceType](https://github.com/MoshiMoshi0/TTController/wiki/PortConfig#DeviceType)
-  * [LedCountHandling](https://github.com/MoshiMoshi0/TTController/wiki/PortConfig#LedCountHandling)
-  * [LedRotation](https://github.com/MoshiMoshi0/TTController/wiki/PortConfig#LedRotation)
-  * [LedReverse](https://github.com/MoshiMoshi0/TTController/wiki/PortConfig#LedReverse)
-* [Examples](https://github.com/MoshiMoshi0/TTController/wiki/PortConfig#Examples)
+  * [Ports](https://github.com/MoshiMoshi0/TTController/wiki/Port-config#Ports)
+  * [Name](https://github.com/MoshiMoshi0/TTController/wiki/Port-config#Name)
+  * [DeviceType](https://github.com/MoshiMoshi0/TTController/wiki/Port-config#DeviceType)
+  * [LedCountHandling](https://github.com/MoshiMoshi0/TTController/wiki/Port-config#LedCountHandling)
+  * [LedRotation](https://github.com/MoshiMoshi0/TTController/wiki/Port-config#LedRotation)
+  * [LedReverse](https://github.com/MoshiMoshi0/TTController/wiki/Port-config#LedReverse)
+* [Examples](https://github.com/MoshiMoshi0/TTController/wiki/Port-config#Examples)
 
 <br>
 
