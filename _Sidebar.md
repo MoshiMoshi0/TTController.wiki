@@ -1,6 +1,5 @@
 <img src="https://github.com/MoshiMoshi0/TTController/blob/master/Assets/logo-512.png" alt="logo" width="256"/>
 
-TTController
 ---
 
 * [General config](https://github.com/MoshiMoshi0/TTController/wiki/General-config)
