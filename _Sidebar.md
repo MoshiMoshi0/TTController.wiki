@@ -4,11 +4,11 @@
 
 * [General config](https://github.com/MoshiMoshi0/TTController/wiki/General-config)
     * [Profile config](https://github.com/MoshiMoshi0/TTController/wiki/Profile-config)
+        * [Speed controller](https://github.com/MoshiMoshi0/TTController/wiki/SpeedController)
+        * [Effect](https://github.com/MoshiMoshi0/TTController/wiki/Effect)
     * [ComputerStateProfile config](https://github.com/MoshiMoshi0/TTController/wiki/ComputerStateProfile-config)
     * [Port config](https://github.com/MoshiMoshi0/TTController/wiki/Port-config)
     * [Sensor config](https://github.com/MoshiMoshi0/TTController/wiki/Sensor-config)
-    * [Speed controller](https://github.com/MoshiMoshi0/TTController/wiki/SpeedController)
-    * [Effect](https://github.com/MoshiMoshi0/TTController/wiki/Effect)
 
 ---
 
