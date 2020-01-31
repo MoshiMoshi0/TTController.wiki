@@ -35,6 +35,8 @@ Determines state type that enables this profile
 Allowed values:
 <pre>"Boot", "Shutdown", "Suspend"</pre>
 
+> If you want to update or add more profiles with **Boot** type, you need to modify `TTController.Service.exe.Config` file and remove `<add key="boot-profile-saved" value="true" />` line if its present or change its `value` to `false` and restart the service. This is to save the **Boot** profiles only once, otherwise they will blink when the service loads. 
+
 | Required | Default value | Example 
 |----------|---------------|--------
 | **Yes** | <pre>"Shutdown"</pre> | <pre>"StateType": "Boot"</pre>
