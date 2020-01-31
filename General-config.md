@@ -35,7 +35,7 @@ List of [ProfileConfig](https://github.com/MoshiMoshi0/TTController/wiki/Profile
 | **Yes** | <pre>[]</pre> | <pre>"Profiles": [<br>    {...},<br>    {...}<br>]</pre>
 
 ## ComputerStateProfiles
-List of [ComputerStateProfile](https://github.com/MoshiMoshi0/TTController/wiki/Computer-state-profile-config) objects
+List of [ComputerStateProfileConfig](https://github.com/MoshiMoshi0/TTController/wiki/Computer-state-profile-config) objects
 
 | Required | Default value | Example 
 |----------|---------------|--------
