@@ -47,7 +47,7 @@ See wiki page of the speed controller you are configuring for documentation
 
 | Required | Default value | Example 
 |----------|---------------|--------
-| **Yes** | | <pre>"Config": {<br>    ...<br>}</pre>
+| Depends on speed controller | | <pre>"Config": {<br>    ...<br>}</pre>
 
 # Examples
 ```json
