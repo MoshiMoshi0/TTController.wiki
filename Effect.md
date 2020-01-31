@@ -43,7 +43,7 @@
 ## Type
 Name of the effect
 
-See list of [available effect](https://github.com/MoshiMoshi0/TTController/wiki/Effect#effect-types)
+See list of [available effects](https://github.com/MoshiMoshi0/TTController/wiki/Effect#effect-types)
 
 | Required | Default value | Example 
 |----------|---------------|--------
