@@ -3,7 +3,10 @@
 ---
 
 * [General config](https://github.com/MoshiMoshi0/TTController/wiki/General-config)
-* [Profile config](https://github.com/MoshiMoshi0/TTController/wiki/Profile-config)
+    * [Profile config](https://github.com/MoshiMoshi0/TTController/wiki/Profile-config)
+    * [ComputerStateProfile config](https://github.com/MoshiMoshi0/TTController/wiki/ComputerStateProfile-config)
+    * [Port config](https://github.com/MoshiMoshi0/TTController/wiki/Port-config)
+    * [Sensor config](https://github.com/MoshiMoshi0/TTController/wiki/Sensor-config)
 * [Speed controllers](https://github.com/MoshiMoshi0/TTController/wiki/SpeedController)
     * [PwmSpeedController](https://github.com/MoshiMoshi0/TTController/wiki/PwmSpeedController)
     * [StaticSpeedController](https://github.com/MoshiMoshi0/TTController/wiki/StaticSpeedController)
